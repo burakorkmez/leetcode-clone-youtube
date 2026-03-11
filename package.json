@@ -1,5 +1,5 @@
 {
-	"name": "leetcode-yt",
+	"name": "beatcode",
 	"version": "0.1.0",
 	"private": true,
 	"scripts": {
@@ -9,7 +9,9 @@
 		"lint": "next lint"
 	},
 	"dependencies": {
+		"@codemirror/lang-cpp": "^6.0.3",
 		"@codemirror/lang-javascript": "^6.1.6",
+		"@codemirror/lang-python": "^6.2.1",
 		"@types/node": "18.15.3",
 		"@types/react": "18.0.28",
 		"@types/react-dom": "18.0.11",
@@ -29,6 +31,8 @@
 		"react-toastify": "^9.1.2",
 		"react-youtube": "^10.1.0",
 		"recoil": "^0.7.7",
+		"socket.io": "^4.8.3",
+		"socket.io-client": "^4.8.3",
 		"typescript": "5.0.2"
 	},
 	"devDependencies": {
